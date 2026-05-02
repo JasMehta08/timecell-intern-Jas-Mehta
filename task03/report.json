@@ -1,0 +1,47 @@
+{
+  "provider": "groq",
+  "model": "llama-3.3-70b-versatile",
+  "tone": "beginner",
+  "portfolio": {
+    "_description": "Aggressive growth \u2014 50 Lakh INR. Represents a young entrepreneur (late 20s) with high risk tolerance and no dependents. Heavy in crypto (BTC + ETH = 55%) and high-volatility equities (small-cap MF + startup equity = 40%). Ruin test will almost certainly FAIL. Expect an Aggressive verdict.",
+    "total_value_inr": 5000000,
+    "monthly_expenses_inr": 60000,
+    "assets": [
+      {
+        "name": "BTC",
+        "allocation_pct": 35,
+        "expected_crash_pct": -80
+      },
+      {
+        "name": "ETH",
+        "allocation_pct": 20,
+        "expected_crash_pct": -85
+      },
+      {
+        "name": "SmallCap_MF",
+        "allocation_pct": 25,
+        "expected_crash_pct": -60
+      },
+      {
+        "name": "Startup_Equity",
+        "allocation_pct": 15,
+        "expected_crash_pct": -90
+      },
+      {
+        "name": "CASH",
+        "allocation_pct": 5,
+        "expected_crash_pct": 0
+      }
+    ]
+  },
+  "explanation": {
+    "risk_summary": "This portfolio has a high risk profile, with 35% allocated to BTC and 20% to ETH, which have worst-case crash percentages of -80% and -85% respectively. In the event of a worst-case crash, the portfolio's value could drop to INR 13.25 L, leaving a runway of 22 months. The portfolio does pass the 12-month ruin test, but the moderate crash scenario still results in a significant drop in value to INR 31.62 L. The overall risk is elevated due to the large allocations to volatile assets like BTC and ETH.",
+    "doing_well": "The investor is doing well by holding 5% of the portfolio in CASH, which provides a safe haven and can help mitigate losses in the event of a market downturn.",
+    "should_change": "The investor should consider reducing the allocation to BTC, which is the highest-risk contributor and has a significant impact on the portfolio's overall risk, by potentially reallocating some of the 35% to more stable assets to reduce the risk of a large loss.",
+    "verdict": "Aggressive"
+  },
+  "usage": {
+    "input_tokens": 924,
+    "output_tokens": 238
+  }
+}

@@ -1,0 +1,11 @@
+{
+    "_description": "Mixed portfolio — 1 Crore INR. Default example from the assessment. A moderately aggressive allocation with significant crypto exposure (30% BTC) alongside NIFTY50 equity, gold, and cash. Expect an Aggressive verdict due to BTC's -80% crash risk.",
+    "total_value_inr": 10000000,
+    "monthly_expenses_inr": 80000,
+    "assets": [
+        {"name": "BTC",     "allocation_pct": 30, "expected_crash_pct": -80},
+        {"name": "NIFTY50", "allocation_pct": 40, "expected_crash_pct": -40},
+        {"name": "GOLD",    "allocation_pct": 20, "expected_crash_pct": -15},
+        {"name": "CASH",    "allocation_pct": 10, "expected_crash_pct":   0}
+    ]
+}

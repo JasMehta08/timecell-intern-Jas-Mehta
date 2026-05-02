@@ -1,0 +1,12 @@
+{
+    "_description": "Aggressive growth — 50 Lakh INR. Represents a young entrepreneur (late 20s) with high risk tolerance and no dependents. Heavy in crypto (BTC + ETH = 55%) and high-volatility equities (small-cap MF + startup equity = 40%). Ruin test will almost certainly FAIL. Expect an Aggressive verdict.",
+    "total_value_inr": 5000000,
+    "monthly_expenses_inr": 60000,
+    "assets": [
+        {"name": "BTC",             "allocation_pct": 35, "expected_crash_pct": -80},
+        {"name": "ETH",             "allocation_pct": 20, "expected_crash_pct": -85},
+        {"name": "SmallCap_MF",     "allocation_pct": 25, "expected_crash_pct": -60},
+        {"name": "Startup_Equity",  "allocation_pct": 15, "expected_crash_pct": -90},
+        {"name": "CASH",            "allocation_pct":  5, "expected_crash_pct":   0}
+    ]
+}

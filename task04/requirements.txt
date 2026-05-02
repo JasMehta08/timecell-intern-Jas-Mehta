@@ -1,0 +1,7 @@
+# Task 04 dependencies.
+# All of these are already installed if you completed Tasks 02 and 03.
+
+boto3>=1.34.0          # AWS Bedrock (LLM provider)
+requests>=2.31.0       # HTTP calls (Groq fallback + task02 market fetch)
+yfinance>=0.2.31       # Yahoo Finance market data (via task02)
+python-dotenv>=1.0.0   # .env file loading

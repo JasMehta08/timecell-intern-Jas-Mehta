@@ -1,0 +1,8 @@
+# Cache and user config (generated at runtime)
+.price_cache.json
+.market_fetch_config.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo

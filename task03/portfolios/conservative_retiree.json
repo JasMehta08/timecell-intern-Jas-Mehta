@@ -1,0 +1,11 @@
+{
+    "_description": "Conservative retiree — 3 Crore INR. Represents a retired couple in their mid-60s with a large corpus and stable monthly needs. Heavy in Fixed Deposits and government bonds for capital preservation, with a small equity allocation for inflation hedging. Expect a Conservative or Balanced verdict.",
+    "total_value_inr": 30000000,
+    "monthly_expenses_inr": 150000,
+    "assets": [
+        {"name": "Fixed_Deposit",  "allocation_pct": 45, "expected_crash_pct":   0},
+        {"name": "Govt_Bonds",     "allocation_pct": 25, "expected_crash_pct":  -5},
+        {"name": "GOLD",           "allocation_pct": 20, "expected_crash_pct": -15},
+        {"name": "NIFTY50",        "allocation_pct": 10, "expected_crash_pct": -40}
+    ]
+}
